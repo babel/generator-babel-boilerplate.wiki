@@ -1,4 +1,4 @@
-This is a list of example projects that were built with this boilerplate. Did you use this to make a project? Do add it!
+This is a list of example projects that were built with this boilerplate. Feel free to add any of your own projects.
 
 
 - [Backbone.SimpleAuth](https://github.com/jmeas/backbone.simple-auth)
