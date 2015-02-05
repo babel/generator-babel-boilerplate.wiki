@@ -1,6 +1,6 @@
 Follow these steps to set up Code Climate in your new repository.
 
-- Create an account at Code Climate and login
+- Create an account at Code Climate, then login
 - Go to `https://codeclimate.com/github/{{ github_user }}/{{ repo_name }}`. Click add.
 - Next, head to the homepage of `https://codeclimate.com`. Hover over the name of the newly-added repository and click 'Settings' (it appears on hover)
 - Grab your token from the `Test Coverage` section. The token in the example code that they provide **is** your token.
