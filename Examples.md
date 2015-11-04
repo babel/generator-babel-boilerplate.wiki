@@ -13,3 +13,4 @@ This is a list of example projects that were built with this boilerplate. Feel f
 - [within-periodic-hole.js](https://github.com/jmeas/within-periodic-hole.js)
 - [marionette.toolkit](https://github.com/RoundingWellOS/marionette.toolkit)
 - [transceiver](https://github.com/risq/transceiver)
+- [investigator](https://github.com/risq/investigator)
