@@ -14,3 +14,4 @@ This is a list of example projects that were built with this boilerplate. Feel f
 - [marionette.toolkit](https://github.com/RoundingWellOS/marionette.toolkit)
 - [transceiver](https://github.com/risq/transceiver)
 - [investigator](https://github.com/risq/investigator)
+- [Switch](https://github.com/fluidicagency/switch)
